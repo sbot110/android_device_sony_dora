@@ -40,7 +40,9 @@ PRODUCT_COPY_FILES += \
 
 # Device init scripts
 PRODUCT_PACKAGES += \
-    init.target.rc
+    init.target.rc \
+    libnetutils.vendor \
+    libsqlite.vendor
 
 # Input
 PRODUCT_COPY_FILES += \

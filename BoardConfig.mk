@@ -39,3 +39,16 @@ BOARD_USERDATAIMAGE_PARTITION_SIZE := 22187851776
 
 # Sony Xperia X Performance: legacy A-only partition layout.
 AB_OTA_UPDATER := false
+
+
+
+
+# BEGIN LOCAL LOS22 SOURCE419
+TARGET_KERNEL_SOURCE := kernel/sony/msm8996-4.19
+TARGET_KERNEL_CONFIG := tone_dora_defconfig
+TARGET_KERNEL_VERSION := 4.19
+TARGET_PREBUILT_KERNEL := device/sony/dora/prebuilt/kernel419/Image.gz-dtb
+TARGET_FORCE_PREBUILT_KERNEL := true
+BOARD_KERNEL_IMAGE_NAME := Image.gz-dtb
+BOARD_KERNEL_APPEND_DTBS :=
+# END LOCAL LOS22 SOURCE419

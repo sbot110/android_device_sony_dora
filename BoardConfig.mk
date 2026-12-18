@@ -51,4 +51,6 @@ TARGET_PREBUILT_KERNEL := device/sony/dora/prebuilt/kernel419/Image.gz-dtb
 TARGET_FORCE_PREBUILT_KERNEL := true
 BOARD_KERNEL_IMAGE_NAME := Image.gz-dtb
 BOARD_KERNEL_APPEND_DTBS :=
+# S1Boot FOTAKernel/fastboot requires gzip ramdisk (XZ hangs before kernel boot)
+BOARD_RAMDISK_USE_XZ := false
 # END LOCAL LOS22 SOURCE419
